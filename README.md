@@ -1,0 +1,61 @@
+<div align="center">
+
+# Toni Hadi Prasetyo
+
+### Marketplace Specialist & AI Developer
+
+Building practical AI solutions, marketplace systems, and workflow automation.
+
+[GitHub](https://github.com/tons31) · [LinkedIn](https://www.linkedin.com/in/toni-hadi-prasetyo-s-kom-98281718a/) · [Portfolio source](https://github.com/tons31/portofolio)
+
+</div>
+
+---
+
+## About
+
+I'm **Toni Hadi Prasetyo**, an Indonesian technology practitioner working across marketplace operations, AI development, Python, and web-based business systems.
+
+I focus on turning operational problems into practical, testable software — from marketplace and inventory workflows to AI-assisted evaluation and automation.
+
+## Focus Areas
+
+- **AI & Evaluation:** Python tooling, structured outputs, benchmark design, typed evaluation, and human-in-the-loop workflows.
+- **Marketplace Systems:** product and SKU workflows, inventory operations, reconciliation, and operational reporting.
+- **Automation:** reliable workflows, validation, error handling, and integrations.
+- **Web Development:** PHP, MySQL, JavaScript, and responsive business applications.
+
+## Open Source Contributions
+
+Public contributions to the **OpenAI Cookbook**:
+
+| Contribution | My role | Current status |
+|---|---|---|
+| [#3360 — Token estimation](https://github.com/openai/openai-cookbook/pull/3360) | Pull request author | Open · Not merged |
+| [#3361 — JSONL error diagnostics](https://github.com/openai/openai-cookbook/pull/3361) | Pull request author | Open · Not merged |
+| [#3156 — Notebook path validation](https://github.com/openai/openai-cookbook/pull/3156#pullrequestreview-6095236647) | Technical reviewer; PR authored by [BichengWang](https://github.com/BichengWang) | Review suggestion implemented in the PR branch · PR not merged |
+
+The #3156 review discussed preserving POSIX notebook filenames when Git returns unusual filename bytes. The PR author subsequently updated the implementation to read Git output as bytes and decode each filename with `os.fsdecode`, adding CR/CRLF regression coverage.
+
+These are independent community contributions. They do not imply employment by, endorsement from, or official affiliation with OpenAI.
+
+## Selected Work
+
+- [Portfolio repository](https://github.com/tons31/portofolio) — source repository for my professional portfolio.
+- [OpenAI Cookbook fork](https://github.com/tons31/openai-cookbook) — public fork used for my Cookbook contributions.
+
+Additional marketplace and AI prototypes are being developed privately and are not linked here until they have passed release and privacy review.
+
+## Technologies & Interests
+
+`Python` · `AI Evaluation` · `Automation` · `PHP` · `MySQL` · `JavaScript` · `GitHub` · `Marketplace Systems`
+
+## Connect
+
+- LinkedIn: [Toni Hadi Prasetyo, S.Kom](https://www.linkedin.com/in/toni-hadi-prasetyo-s-kom-98281718a/)
+- Portfolio source: [github.com/tons31/portofolio](https://github.com/tons31/portofolio)
+- GitHub: [@tons31](https://github.com/tons31)
+
+---
+
+<sub>Profile maintained by Toni Hadi Prasetyo · Last updated: 30 November 2026</sub>
