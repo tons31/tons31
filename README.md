@@ -39,12 +39,13 @@ The #3156 review discussed preserving POSIX notebook filenames when Git returns 
 
 These are independent community contributions. They do not imply employment by, endorsement from, or official affiliation with OpenAI.
 
-## Selected Work
+## Selected Public Work
 
-- [Portfolio repository](https://github.com/tons31/portofolio) — source repository for my professional portfolio.
-- [OpenAI Cookbook fork](https://github.com/tons31/openai-cookbook) — public fork used for my Cookbook contributions.
+- [OpenAI Cookbook fork](https://github.com/tons31/openai-cookbook) — public fork associated with my contributions to the upstream Cookbook. My pull requests are linked above.
+- [KNN Product Recommendation System](https://github.com/tons31/Kelas-PakAR-WawasanDanAplikasiTeknologi) — an academic product-recommendation project using product price and rating features with Python, pandas, and scikit-learn.
+- [Portfolio source repository](https://github.com/tons31/portofolio) — portfolio code repository; the public README and presentation are being refreshed.
 
-Additional marketplace and AI prototypes are being developed privately and are not linked here until they have passed release and privacy review.
+Private AI and marketplace prototypes are intentionally not linked here until they pass release, privacy, and licensing review.
 
 ## Technologies & Interests
 
