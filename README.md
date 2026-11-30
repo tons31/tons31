@@ -47,6 +47,10 @@ These are independent community contributions. They do not imply employment by, 
 
 Private AI and marketplace prototypes are intentionally not linked here until they pass release, privacy, and licensing review.
 
+## Research & Publications
+
+- **Co-author — [Penyuluhan Hukum tentang Literasi Digital dan Pergaulan Siswa SMP Negeri 5 Solear dalam Perspektif UU ITE](https://ejournal.urindo.ac.id/index.php/PAMAS/article/view/7678)** — *Jurnal Pelayanan dan Pengabdian Masyarakat (PAMAS)*, Vol. 10 No. 4, published 3 November 2026. DOI: [10.52643/pamas.v10i4.7678](https://doi.org/10.52643/pamas.v10i4.7678). [GARUDA record](https://garuda.kemdiktisaintek.go.id/documents/detail/6888987).
+
 ## Technologies & Interests
 
 `Python` · `AI Evaluation` · `Automation` · `PHP` · `MySQL` · `JavaScript` · `GitHub` · `Marketplace Systems`
